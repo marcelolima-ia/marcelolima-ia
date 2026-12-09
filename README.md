@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou o Marcelo Lima 👋</h1>
 <p align="center">
-  <b>Desenvolvedor full stack · Automação fiscal e contábil</b><br>
+  <b>Forward Deployed Engineer (FDE) · Desenvolvedor full stack · Automação fiscal e contábil</b><br>
   Programador especialista em resolver problemas de contabilidade — São Paulo, Brasil 🇧🇷
 </p>
 
